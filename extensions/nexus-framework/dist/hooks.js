@@ -1,0 +1,17 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.onBeforeBuild = exports.unload = exports.load = void 0;
+const i18n_sprite_cleaner_1 = require("./i18n-sprite-cleaner");
+const PACKAGE_NAME = 'nexus-framework';
+const load = function () { };
+exports.load = load;
+const unload = function () { };
+exports.unload = unload;
+const onBeforeBuild = async function () {
+    const changedCount = (0, i18n_sprite_cleaner_1.cleanI18nSpriteSerializedDependencies)(Editor.Project.path);
+    if (changedCount > 0) {
+        console.log(`[${PACKAGE_NAME}] Cleaned i18n sprite preview dependencies before build: ${changedCount}`);
+    }
+};
+exports.onBeforeBuild = onBeforeBuild;
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiaG9va3MuanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyIuLi9zb3VyY2UvaG9va3MudHMiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6Ijs7O0FBQUEsK0RBQThFO0FBRTlFLE1BQU0sWUFBWSxHQUFHLGlCQUFpQixDQUFDO0FBRWhDLE1BQU0sSUFBSSxHQUFHLGNBQWtCLENBQUMsQ0FBQztBQUEzQixRQUFBLElBQUksUUFBdUI7QUFFakMsTUFBTSxNQUFNLEdBQUcsY0FBa0IsQ0FBQyxDQUFDO0FBQTdCLFFBQUEsTUFBTSxVQUF1QjtBQUVuQyxNQUFNLGFBQWEsR0FBRyxLQUFLO0lBQzlCLE1BQU0sWUFBWSxHQUFHLElBQUEsMkRBQXFDLEVBQUMsTUFBTSxDQUFDLE9BQU8sQ0FBQyxJQUFJLENBQUMsQ0FBQztJQUNoRixJQUFJLFlBQVksR0FBRyxDQUFDLEVBQUUsQ0FBQztRQUNuQixPQUFPLENBQUMsR0FBRyxDQUFDLElBQUksWUFBWSw0REFBNEQsWUFBWSxFQUFFLENBQUMsQ0FBQztJQUM1RyxDQUFDO0FBQ0wsQ0FBQyxDQUFDO0FBTFcsUUFBQSxhQUFhLGlCQUt4QiIsInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IGNsZWFuSTE4blNwcml0ZVNlcmlhbGl6ZWREZXBlbmRlbmNpZXMgfSBmcm9tICcuL2kxOG4tc3ByaXRlLWNsZWFuZXInO1xyXG5cclxuY29uc3QgUEFDS0FHRV9OQU1FID0gJ25leHVzLWZyYW1ld29yayc7XHJcblxyXG5leHBvcnQgY29uc3QgbG9hZCA9IGZ1bmN0aW9uKCk6IHZvaWQge307XHJcblxyXG5leHBvcnQgY29uc3QgdW5sb2FkID0gZnVuY3Rpb24oKTogdm9pZCB7fTtcclxuXHJcbmV4cG9ydCBjb25zdCBvbkJlZm9yZUJ1aWxkID0gYXN5bmMgZnVuY3Rpb24oKTogUHJvbWlzZTx2b2lkPiB7XHJcbiAgICBjb25zdCBjaGFuZ2VkQ291bnQgPSBjbGVhbkkxOG5TcHJpdGVTZXJpYWxpemVkRGVwZW5kZW5jaWVzKEVkaXRvci5Qcm9qZWN0LnBhdGgpO1xyXG4gICAgaWYgKGNoYW5nZWRDb3VudCA+IDApIHtcclxuICAgICAgICBjb25zb2xlLmxvZyhgWyR7UEFDS0FHRV9OQU1FfV0gQ2xlYW5lZCBpMThuIHNwcml0ZSBwcmV2aWV3IGRlcGVuZGVuY2llcyBiZWZvcmUgYnVpbGQ6ICR7Y2hhbmdlZENvdW50fWApO1xyXG4gICAgfVxyXG59O1xyXG4iXX0=
